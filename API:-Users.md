@@ -53,7 +53,7 @@ The User API is used to create and get users. Refer to the UserOptions API for a
   * `ignored` - Only include users the user is ignoring.
 
 ## Response Tree
-* users
+* users (**array\<user\>**)
   * avatar
   * profile
   * nameFormat
