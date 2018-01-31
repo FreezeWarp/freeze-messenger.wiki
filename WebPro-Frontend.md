@@ -26,9 +26,12 @@ WebPro automatically formats four special types of links. All of these can be in
 * A variety of **Social Links** will automatically be formatted as social embeds. These include:
     * DailyMotion Videos
     * DeviantArt Images
-    * Facebook Videos
+    * Facebook Videos and Posts
     * Flickr Images
+    * Instagram Posts
     * Twitch.tv Videos
     * Twitter Posts
+    * Soundcloud Posts
+    * Vimeo Videos
 
 Regular links will be formatted as such.
