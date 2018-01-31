@@ -1,6 +1,15 @@
 ![](https://raw.githubusercontent.com/FreezeWarp/freeze-messenger/master/artifacts/screenshot1.png)
 The WebPro frontend is packaged with FreezeMessenger, and used by default.
 
+# Browser Support
+Primary WebPro functionality should support the latest Firefox, Chrome, Safari, and Edge releases. It should also be compatible with Internet Explorer 11.
+
+Secondary functionality support may vary by browser. Current limitations include:
+* Push messaging is only supported by Chrome and Firefox.
+* Copy/paste uploads are only supported by Chrome and Firefox.
+* Popup notifications on new messages are not supported by IE11.
+* Audio notifications on new messages are not supported by IE11.
+
 # Formatting
 ## Markdown
 WebPro automatically formats a small subset of [Markdown](https://en.wikipedia.org/wiki/Markdown). This includes the following:
