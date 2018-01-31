@@ -12,4 +12,4 @@ Right now, the following functionality would be best targeted for testing:
 ### Expected Behaviour
 Note that the following is generally expected behaviour:
 1. If you follow a room, you may not be notified of new messages in it for a few minutes.
-2. If push messaging is enabled, the program may occasionally stop working -- for instance, you will stop receiving messages in open rooms. If this happens, simply refresh the program. (This will be fixed, of-course, but don't worry about reporting it.)
+2. If push messaging is enabled, the program may occasionally stop working -- for instance, you will stop receiving messages in open rooms. If this happens, simply refresh the program. (Push messaging should be stabilised by Beta 4, at which point bug reports on it will be welcome.)
