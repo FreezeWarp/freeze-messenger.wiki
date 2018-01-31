@@ -6,7 +6,8 @@ FreezeMessenger is now welcoming beta testers. As of Beta 3, most functionality 
 ### Hotspots
 Right now, the following functionality would be best targeted for testing:
 1. Logging in with different social media accounts.
-2. Following many different rooms, and observing how well new message notifications to different rooms come in.  
+2. Following many different rooms, and observing how well new message notifications to different rooms come in.
+3. Use FreezeMessenger on Android, iPhone, and Internet Explorer 11. None of these platforms are well tested, but should be supported. Additionally, try using push messaging on Android.
 
 ### Expected Behaviour
 Note that the following is generally expected behaviour:
